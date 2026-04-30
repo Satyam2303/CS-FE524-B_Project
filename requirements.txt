@@ -1,0 +1,6 @@
+openai
+pandas
+requests
+beautifulsoup4
+lxml
+sec-edgar-downloader
